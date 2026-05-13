@@ -1,22 +1,29 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
 
-int main() {
-    int a[5] = {10,20,30,40,50};
-    int low = 0, high = 4, mid, key = 30;
+int main()
+{
+    cout<<"Program Running\n";
 
-    while(low <= high) {
-        mid = (low + high) / 2;
+    int a[5]={10,20,30,40,50};
+    int low=0, high=4, mid, key=30;
 
-        if(a[mid] == key) {
-            cout << "Found";
+    while(low<=high)
+    {
+        mid=(low+high)/2;
+
+        if(a[mid]==key)
+        {
+            cout<<"Found";
             return 0;
         }
-        else if(a[mid] < key)
-            low = mid + 1;
+        else if(a[mid]<key)
+            low=mid+1;
         else
-            high = mid - 1;
+            high=mid-1;
     }
 
-    cout << "Not Found";
+    cout<<"Not Found";
+
+    return 0;
 }
